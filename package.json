@@ -1,6 +1,6 @@
 {
   "name": "quotai-cli",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Official Quotai CLI — push and pull translation files from your terminal",
   "type": "module",
   "bin": {
@@ -23,7 +23,8 @@
   "scripts": {
     "build": "tsc",
     "dev": "tsc --watch",
-    "prepublishOnly": "npm run build"
+    "prepublishOnly": "npm run build",
+    "postbuild": "node -e \"require('fs').chmodSync('bin/quotai.js', 0o755)\""
   },
   "keywords": [
     "quotai",
@@ -35,6 +36,10 @@
   "license": "MIT",
   "engines": {
     "node": ">=18.0.0"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
   },
   "dependencies": {
     "commander": "^12.1.0",
