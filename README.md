@@ -96,10 +96,35 @@ quotai pull --branch 674abc123def456789012345
 ## Development
 
 ```bash
-cd cli
+git clone https://github.com/momostafas/quotai-cli.git
+cd quotai-cli
 npm install
 npm run build
-node dist/cli/index.js --help
+npm link
+node bin/quotai.js --help
+```
+
+### Publish to npm (maintainers)
+
+1. Create an **Automation** token at [npmjs.com → Access Tokens](https://www.npmjs.com/settings/quotai/tokens).
+2. Add it to GitHub:
+
+   ```bash
+   gh secret set NPM_TOKEN --repo momostafas/quotai-cli
+   ```
+
+3. Tag a release (CI publishes on tag push):
+
+   ```bash
+   git tag v0.1.1 && git push origin v0.1.1
+   ```
+
+   Or run **Publish to npm** manually from the Actions tab.
+
+Local publish (requires 2FA OTP):
+
+```bash
+npm publish --access public --otp=YOUR_6_DIGIT_CODE
 ```
 
 ## License
