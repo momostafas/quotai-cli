@@ -4,9 +4,10 @@
   "description": "Official Quotai CLI — push and pull translation files from your terminal",
   "type": "module",
   "bin": {
-    "quotai": "./dist/cli/index.js"
+    "quotai": "./bin/quotai.js"
   },
   "files": [
+    "bin",
     "dist",
     "README.md",
     "LICENSE"
