@@ -1,0 +1,48 @@
+{
+  "name": "quotai-cli",
+  "version": "0.1.0",
+  "description": "Official Quotai CLI — push and pull translation files from your terminal",
+  "type": "module",
+  "bin": {
+    "quotai": "./dist/cli/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/momostafas/quotai-cli.git"
+  },
+  "homepage": "https://github.com/momostafas/quotai-cli#readme",
+  "bugs": {
+    "url": "https://github.com/momostafas/quotai-cli/issues"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "quotai",
+    "i18n",
+    "cli",
+    "localization",
+    "translations"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "commander": "^12.1.0",
+    "ora": "^8.1.1",
+    "picocolors": "^1.1.1",
+    "quotai-sdk": "^0.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.12.0",
+    "typescript": "^5.4.0"
+  }
+}
