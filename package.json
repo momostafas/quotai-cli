@@ -1,6 +1,6 @@
 {
   "name": "quotai-cli",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Official Quotai CLI — push and pull translation files from your terminal",
   "type": "module",
   "bin": {
